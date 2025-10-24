@@ -1,0 +1,647 @@
+{"timestamp": "2025-07-30T16:13:33", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Starting RSS fetch for 7 feeds."}
+{"timestamp": "2025-07-30T16:13:33", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://techcrunch.com/feed/"}
+{"timestamp": "2025-07-30T16:13:34", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: YouTube loosens profanity rules for monetized videos"}
+{"timestamp": "2025-07-30T16:13:34", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AIR lands $23M to bring its eVTOLs to the US"}
+{"timestamp": "2025-07-30T16:13:34", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Observe continues to adapt to the changing world of software observability"}
+{"timestamp": "2025-07-30T16:13:34", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google says it will sign EU\u2019s AI code of practice"}
+{"timestamp": "2025-07-30T16:13:34", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Footnotes, TikTok\u2019s crowdsourced fact-checks, launches in the US"}
+{"timestamp": "2025-07-30T16:13:34", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: TikTok adds new parental controls, tools for creators"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Space Force bets on commercial entrants in $4B satcom contest"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Nvidia AI chip challenger Groq said to be nearing new fundraising at $6B valuation"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Luma and Runway expect robotics to eventually be a big revenue driver for them"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google says UK government has not demanded an encryption backdoor for its users\u2019 data"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Anthropic reportedly nears $170B valuation with potential $5B round"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: SOSV bets plasma will change everything from semiconductors to spacecraft"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Cash App users can now pool money for group payments \u2014 even with non-users"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google\u2019s NotebookLM rolls out Video Overviews"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: OpenAI launches Study Mode in ChatGPT"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Spotify hints at a more chatty voice AI interface in the future"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Tea app disables DMs after second data breach exposed over a million private messages"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: YouTube rolls out age-estimation tech to identify US teens and apply additional protections"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google\u2019s AI Mode gets new \u2018Canvas\u2019 feature, real-time help with Search Live, and more"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Telecom giant Orange warns of disruption amid ongoing cyberattack"}
+{"timestamp": "2025-07-30T16:13:35", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://blogs.nvidia.com/feed/"}
+{"timestamp": "2025-07-30T16:13:36", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: \u2018WUCHANG: Fallen Feathers\u2019 Lands in the Cloud"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Creative Agency Black Mixture Creates Stunning Visuals With Generative AI Powered by NVIDIA RTX"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Into the Omniverse: How Global Brands Are Scaling Personalized Advertising With AI and 3D Content Generation"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI On: How Financial Services Companies Use Agentic AI to Enhance Productivity, Efficiency and Security"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Isambard-AI, the UK\u2019s Most Powerful AI Supercomputer, Goes Live"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: GeForce NOW Delivers Justice With \u2018RoboCop: Rogue City \u2014 Unfinished Business\u2019"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Deadline Extended \u2014 Create a Project G-Assist Plug-In for a Chance to Win an NVIDIA GeForce RTX GPU and Laptop"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: NVIDIA CEO Jensen Huang Promotes AI in Washington, DC and China"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: A Gaming GPU Helps Crack the Code on a Thousand-Year Cultural Conversation"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Indonesia on Track to Achieve Sovereign AI Goals With NVIDIA, Cisco and IOH"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Reach the \u2018PEAK\u2019 on GeForce NOW"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: How to Run Coding Assistants for Free on RTX AI PCs and Workstations"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: GeForce NOW\u2019s 20 July Games Bring the Heat to the Cloud"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: NVIDIA RTX AI Accelerates FLUX.1 Kontext \u2014 Now Available for Download"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: How AI Factories Can Help Relieve Grid Stress"}
+{"timestamp": "2025-07-30T16:13:37", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Game On With GeForce NOW, the Membership That Keeps on Delivering"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Startup Uses NVIDIA RTX-Powered Generative AI to Make Coolers, Cooler"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Into the Omniverse: World Foundation Models Advance Autonomous Vehicle Simulation and Safety"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://venturebeat.com/feed/"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google DeepMind says its new AI can map the entire planet with unprecedented accuracy"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Runloop lands $7M to power AI coding agents with cloud-based devboxes"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Nightfall launches \u2018Nyx,\u2019 an AI that automates data loss prevention at enterprise scale"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: How can enterprises keep systems safe as AI agents join human employees? Cyata launches with a new, dedicated solution"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI vs. AI: Prophet Security raises $30M to replace human analysts with autonomous defenders"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Arcee opens up new enterprise-focused, customizable AI model AFM-4.5B trained on \u2018clean, rigorously filtered data\u2019"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Positron believes it has found the secret to take on Nvidia in AI inference chips \u2014 here\u2019s how it could benefit enterprises"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: ChatGPT just got smarter: OpenAI\u2019s Study Mode helps students learn step-by-step"}
+{"timestamp": "2025-07-30T16:13:38", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Stack Overflow data reveals the hidden productivity tax of \u2018almost right\u2019 AI code"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Sparrow raises $35M Series B to automate the employee leave management nightmare"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Writer launches a \u2018super agent\u2019 that actually gets sh*t done, outperforms OpenAI on key benchmarks"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Chinese startup Z.ai launches powerful open source GLM-4.5 model family with PowerPoint creation"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: No more links, no more scrolling\u2014The browser is becoming an AI Agent"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Anthropic throttles Claude rate limits, devs call foul"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: How E2B became essential to 88% of Fortune 100 companies and raised $21 million"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: When progress doesn\u2019t feel like home: Why many are hesitant to join the AI migration"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Why AI is making us lose our minds (and not in the way you\u2019d think)"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Meta announces its Superintelligence Labs Chief Scientist: former OpenAI GPT-4 co-creator Shengjia Zhao"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: New AI architecture delivers 100x faster reasoning than LLMs with just 1,000 training examples"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: CoSyn: The open-source tool that\u2019s making GPT-4V-level vision AI accessible to everyone"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: It\u2019s Qwen\u2019s summer: new open source Qwen3-235B-A22B-Thinking-2507 tops OpenAI, Gemini reasoning models on key benchmarks"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Anthropic unveils \u2018auditing agents\u2019 to test for AI misalignment"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Freed says 20,000 clinicians are using its medical AI transcription \u2018scribe,\u2019 but competition is rising fast"}
+{"timestamp": "2025-07-30T16:13:39", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://arstechnica.com/tag/artificial-intelligence/feed/"}
+{"timestamp": "2025-07-30T16:13:40", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Delta\u2019s AI spying to \u201cjack up\u201d prices must be banned, lawmakers say"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google\u2019s new \u201cWeb Guide\u201d will use AI to organize your search results"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Trump\u2019s order to make chatbots anti-woke is unconstitutional, senator says"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI video is invading YouTube Shorts and Google Photos starting today"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Surprising no one, new research says AI Overviews cause massive drop in search clicks"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: It\u2019s \u201cfrighteningly likely\u201d many US courts will overlook AI errors, expert says"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Will AI end cheap flights? Critics attack Delta\u2019s \u201cpredatory\u201d AI pricing."}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Cops\u2019 favorite AI tool automatically deletes evidence of when AI was used"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Everything tech giants will hate about the EU\u2019s new AI rules"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Cloudflare wants Google to change its AI search crawling. Google likely won\u2019t."}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Meta\u2019s \u201cAI superintelligence\u201d effort sounds just like its failed \u201cmetaverse\u201d"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: xAI data center gets air permit to run 15 turbines, but imaging shows 24 on site"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Everything that could go wrong with X\u2019s new AI-written community notes"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: NYT to start searching deleted ChatGPT logs after beating OpenAI in court"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Nudify app\u2019s plan to dominate deepfake porn hinges on Reddit, 4chan, and Telegram, docs show"}
+{"timestamp": "2025-07-30T16:13:41", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Pay up or stop scraping: Cloudflare program charges bots for each crawl"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Half a million Spotify users are unknowingly grooving to an AI-generated band"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google begins rolling out AI search in YouTube"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Key fair use ruling clarifies when books can be used for AI training"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google\u2019s new robotics AI can run without the cloud and still tie your shoes"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://www.wired.com/feed/"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: TernX Review (2025): Travel With Young Kids Just Got Easier"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: The Best Kindle of 2025: Paperwhite, Scribe, or Colorsoft?"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: 9 Best Smartwatches (2025): Apple, Wear OS, Hybrid & Kids' Watches"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: 15 Best Laptops (2025), WIRED-Tested and Approved"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: What Your Nighttime Breathing Says About Your Health"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: The 8 Best Amazon Echo and Alexa Speakers (2025): We\u2019ve Tested Them All"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: The Hyperflexible People Who May Help Unlock Better Sleep Apnea Treatments"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Lelo Dot Review: A Clitoral Pinpoint Vibrator"}
+{"timestamp": "2025-07-30T16:13:42", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Top Verizon Promo Codes & Deals | August 2025"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: The 38 Best Shows on Apple TV+ Right Now (August 2025)"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: ChatGPT\u2019s Study Mode Is Here. It Won\u2019t Fix Education\u2019s AI Problems"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: The Pandemic Appears to Have Accelerated Brain Aging, Even in People Who Never Got Covid"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Big Tech Asked for Looser Clean Water Act Permitting. Trump Wants to Give It to Them"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Meta\u2019s AI Recruiting Campaign Finds a New Target"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: A Secretive US Space Plane Will Soon Test Quantum Navigation Technology"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Nvidia Geforce RTX 5060 Review: Not Quite There"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: 7 Best Reading Lights (2025): Clip-On, Rechargeable, Portable"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Apple MacOS Tahoe 26: Top New Features to Try"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Meta Is Going to Let Job Candidates Use AI During Coding Tests"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Wolf Memory Foam Hybrid Premium Firm Mattress Review: A New Alpha"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://www.theverge.com/rss/index.xml"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Inside the LG G5&#8217;s shocking last-place finish at the 2025 TV Shootout"}
+{"timestamp": "2025-07-30T16:13:43", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: TikTok videos are about to get crowdsourced fact checks on them"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Nintendo&#8217;s next Switch 2 Direct is on July 31st"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Adobe releases Windows on Arm versions of Premiere Pro and After Effects"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Samsung Galaxy Z Flip 7 review: more of a good thing"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: The Samsung Galaxy Watch 8 is stuck in a familiar orbit"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Google\u2019s Pixel 10 sure looks like it\u2019ll support magnetic Qi2 charging"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: YouTube makes it easy for TV users to skip to the best bits of videos"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: YouTube tells creators they can drop more F-bombs"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Lovense was told its sex toy app leaked users\u2019 emails and didn&#8217;t fix it"}
+{"timestamp": "2025-07-30T16:13:44", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Fetching: https://www.microsoft.com/en-us/research/feed/"}
+{"timestamp": "2025-07-30T16:13:45", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Navigating medical education in the era of generative AI"}
+{"timestamp": "2025-07-30T16:13:45", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Xinxing Xu bridges AI research and real-world impact at Microsoft Research Asia \u2013 Singapore"}
+{"timestamp": "2025-07-30T16:13:45", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: Technical approach for classifying human-AI interactions at scale"}
+{"timestamp": "2025-07-30T16:13:45", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI Testing and Evaluation: Reflections"}
+{"timestamp": "2025-07-30T16:13:45", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: CollabLLM: Teaching LLMs to collaborate with users"}
+{"timestamp": "2025-07-30T16:13:46", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI Testing and Evaluation: Learnings from cybersecurity"}
+{"timestamp": "2025-07-30T16:13:46", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: How AI will accelerate biomedical research and discovery"}
+{"timestamp": "2025-07-30T16:13:46", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI Testing and Evaluation: Learnings from pharmaceuticals and medical devices"}
+{"timestamp": "2025-07-30T16:13:46", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: AI Testing and Evaluation: Learnings from genome editing"}
+{"timestamp": "2025-07-30T16:13:46", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "Added/Updated: PadChest-GR: A bilingual grounded radiology reporting benchmark for chest X-rays"}
+{"timestamp": "2025-07-30T16:13:46", "level": "INFO", "logger": "bites_ai.fetcher.fetch_rss", "message": "RSS fetch job completed."}
+{"timestamp": "2025-07-30T16:14:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Starting article scraping process."}
+{"timestamp": "2025-07-30T16:14:02", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/ai/2025/06/half-a-million-spotify-users-are-unknowingly-grooving-to-an-ai-generated-band/"}
+{"timestamp": "2025-07-30T16:14:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/ai/2025/07/googles-new-web-guide-will-use-ai-to-organize-your-search-results/"}
+{"timestamp": "2025-07-30T16:14:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/ai/2025/07/metas-ai-superintelligence-effort-sounds-just-like-its-failed-metaverse/"}
+{"timestamp": "2025-07-30T16:14:05", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:05", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/ai/2025/07/research-shows-google-ai-overviews-reduce-website-clicks-by-almost-half/"}
+{"timestamp": "2025-07-30T16:14:06", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:06", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/gadgets/2025/06/google-begins-rolling-out-ai-search-in-youtube/"}
+{"timestamp": "2025-07-30T16:14:07", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:07", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/google/2025/06/google-releases-first-cloud-free-ai-robotics-model/"}
+{"timestamp": "2025-07-30T16:14:08", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:08", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/google/2025/07/ai-video-is-invading-youtube-shorts-and-google-photos-starting-today/"}
+{"timestamp": "2025-07-30T16:14:09", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:09", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/06/key-fair-use-ruling-clarifies-when-books-can-be-used-for-ai-training/"}
+{"timestamp": "2025-07-30T16:14:10", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:10", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/cloudflare-wants-google-to-change-its-ai-search-crawling-google-likely-wont/"}
+{"timestamp": "2025-07-30T16:14:11", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:11", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/cops-favorite-ai-tool-automatically-deletes-evidence-of-when-ai-was-used/"}
+{"timestamp": "2025-07-30T16:14:12", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:12", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/deltas-ai-spying-to-jack-up-prices-must-be-banned-lawmakers-say/"}
+{"timestamp": "2025-07-30T16:14:13", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:13", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/everything-tech-giants-will-hate-about-the-eus-new-ai-rules/"}
+{"timestamp": "2025-07-30T16:14:14", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:14", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/everything-that-could-go-wrong-with-xs-new-ai-written-community-notes/"}
+{"timestamp": "2025-07-30T16:14:15", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:15", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/gop-ignores-groks-right-wing-bias-in-anti-woke-chatbot-fight-democrat-claims/"}
+{"timestamp": "2025-07-30T16:14:16", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:16", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/its-frighteningly-likely-many-us-courts-will-overlook-ai-errors-expert-says/"}
+{"timestamp": "2025-07-30T16:14:17", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:17", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/nudify-apps-plan-to-dominate-deepfake-porn-hinges-on-reddit-docs-show/"}
+{"timestamp": "2025-07-30T16:14:18", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:18", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/nyt-to-start-searching-deleted-chatgpt-logs-after-beating-openai-in-court/"}
+{"timestamp": "2025-07-30T16:14:19", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:19", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/pay-up-or-stop-scraping-cloudflare-program-charges-bots-for-each-crawl/"}
+{"timestamp": "2025-07-30T16:14:20", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:20", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/will-ai-end-cheap-flights-critics-attack-deltas-predatory-ai-pricing/"}
+{"timestamp": "2025-07-30T16:14:21", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:21", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://arstechnica.com/tech-policy/2025/07/xai-gets-an-air-permit-to-power-its-supercomputer-but-pollution-fears-remain/"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/ai-factories-flexible-power-use/"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/financial-services-agentic-ai/"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/gaming-gpu-ceramics/"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:23", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/geforce-now-thursday-elder-scrolls-online-member-reward/"}
+{"timestamp": "2025-07-30T16:14:24", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:24", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/geforce-now-thursday-july-2025-games/"}
+{"timestamp": "2025-07-30T16:14:24", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:24", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/geforce-now-thursday-peak/"}
+{"timestamp": "2025-07-30T16:14:24", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:24", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/geforce-now-thursday-robocop-rogue-city-unfinished-business/"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/geforce-now-thursday-wuchang-fallen-feathers/"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/indonesia-ai-center-of-excellence/"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/isambard-ai/"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:25", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/"}
+{"timestamp": "2025-07-30T16:14:26", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:26", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/personalized-advertising-ai-3d-content-generation/"}
+{"timestamp": "2025-07-30T16:14:26", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:26", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/rtx-ai-garage-black-mixture-flux-stable-diffusion-broadcast/"}
+{"timestamp": "2025-07-30T16:14:26", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:26", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/rtx-ai-garage-coding-assistants/"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/rtx-ai-garage-fity-flex-flux-comfyui-stable-diffusion/"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/rtx-ai-garage-flux-kontext-nim-tensorrt/"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/rtx-ai-garage-g-assist-hackathon-plug-in-last-chance/"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:27", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://blogs.nvidia.com/blog/wfm-advance-av-sim-safety/"}
+{"timestamp": "2025-07-30T16:14:28", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:28", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/anthropic-reportedly-nears-170b-valuation-with-potential-5b-round/"}
+{"timestamp": "2025-07-30T16:14:28", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:28", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/cash-app-users-can-now-pool-money-for-group-payments-even-with-non-users/"}
+{"timestamp": "2025-07-30T16:14:28", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:28", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/google-says-uk-government-not-demanded-encryption-backdoor-for-its-users-data/"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/googles-ai-mode-gets-new-canvas-feature-real-time-help-with-search-live-and-more/"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/googles-notebooklm-rolls-out-video-overviews/"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/luma-and-runway-expect-robotics-to-eventually-be-a-big-revenue-driver-for-them/"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:29", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/nvidia-ai-chip-challenger-groq-said-to-be-nearing-new-fundraising-at-6b-valuation/"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/openai-launches-study-mode-in-chatgpt/"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/sosv-bets-plasma-will-change-everything-from-semiconductors-to-spacecraft/"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/space-force-bets-on-commercial-entrants-in-4b-satcom-contest/"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:30", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/spotify-hints-at-a-more-chatty-voice-ai-interface-in-the-future/"}
+{"timestamp": "2025-07-30T16:14:31", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:31", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/tea-apps-data-breach-gets-much-worse-exposing-over-a-million-private-messages/"}
+{"timestamp": "2025-07-30T16:14:31", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:31", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/telecom-giant-orange-warns-of-disruption-amid-ongoing-cyberattack/"}
+{"timestamp": "2025-07-30T16:14:31", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:31", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/29/youtube-rolls-out-age-estimatation-tech-to-identify-u-s-teens-and-apply-additional-protections/"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/30/air-secures-23m-to-boost-u-s-expansion-and-evtol-innovation/"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/30/google-says-it-will-sign-eus-ai-code-of-practice/"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/30/observe-continues-to-adapt-to-the-changing-world-of-software-observability/"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:32", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/30/tiktok-adds-new-parental-controls-tools-for-creators/"}
+{"timestamp": "2025-07-30T16:14:33", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:33", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/30/tiktoks-crowdsourced-fact-checks-called-footnotes-launch-in-the-u-s/"}
+{"timestamp": "2025-07-30T16:14:33", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:33", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://techcrunch.com/2025/07/30/youtube-loosens-profanity-rules-for-monetized-videos/"}
+{"timestamp": "2025-07-30T16:14:33", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:33", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/ai-vs-ai-prophet-security-raises-30m-to-replace-human-analysts-with-autonomous-defenders/"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/anthropic-throttles-claude-rate-limits-devs-call-foul/"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/anthropic-unveils-auditing-agents-to-test-for-ai-misalignment/"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/arcee-opens-up-new-enterprise-focused-customizable-ai-model-afm-4-5b-trained-on-clean-rigorously-filtered-data/"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:34", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/chatgpt-just-got-smarter-openais-study-mode-helps-students-learn-step-by-step/"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/chinese-startup-z-ai-launches-powerful-open-source-glm-4-5-model-family-with-powerpoint-creation/"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/freed-says-20000-clinicians-are-using-its-medical-ai-transcription-scribe-but-competition-is-rising-fast/"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/google-deepmind-says-its-new-ai-can-map-the-entire-planet-with-unprecedented-accuracy/"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:35", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/how-e2b-became-essential-to-88-of-fortune-100-companies-and-raised-21-million/"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/its-qwens-summer-new-open-source-qwen3-235b-a22b-thinking-2507-tops-openai-gemini-reasoning-models-on-key-benchmarks/"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/meta-announces-its-superintelligence-labs-chief-scientist-former-openai-gpt-4-co-creator-shengjia-zhao/"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/new-ai-architecture-delivers-100x-faster-reasoning-than-llms-with-just-1000-training-examples/"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/nightfall-launches-nyx-an-ai-that-automates-data-loss-prevention-at-enterprise-scale/"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:36", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/no-more-links-no-more-scrolling-the-browser-is-becoming-an-ai-agent/"}
+{"timestamp": "2025-07-30T16:14:37", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:37", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/positron-believes-it-has-found-the-secret-to-take-on-nvidia-in-ai-inference-chips-heres-how-it-could-benefit-enterprises/"}
+{"timestamp": "2025-07-30T16:14:37", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:37", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/runloop-lands-7m-to-power-ai-coding-agents-with-cloud-based-devboxes/"}
+{"timestamp": "2025-07-30T16:14:37", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:37", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/sparrow-raises-35m-series-b-to-automate-the-employee-leave-management-nightmare/"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/stack-overflow-data-reveals-the-hidden-productivity-tax-of-almost-right-ai-code/"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/when-progress-doesnt-feel-like-home-why-many-are-hesitant-to-join-the-ai-migration/"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/why-ai-is-making-us-lose-our-minds-and-not-in-the-way-youd-think/"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:38", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/ai/writer-launches-a-super-agent-that-actually-gets-sht-done-outperforms-openai-on-key-benchmarks/"}
+{"timestamp": "2025-07-30T16:14:39", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:39", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/business/cosyn-the-open-source-tool-thats-making-gpt-4v-level-vision-ai-accessible-to-everyone/"}
+{"timestamp": "2025-07-30T16:14:39", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:39", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://venturebeat.com/security/how-can-enterprises-keep-systems-safe-as-ai-agents-join-human-employees-cyata-launches-with-a-new-dedicated-solution/"}
+{"timestamp": "2025-07-30T16:14:39", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:39", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/blog/collabllm-teaching-llms-to-collaborate-with-users/"}
+{"timestamp": "2025-07-30T16:14:40", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:40", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/blog/padchest-gr-a-bilingual-grounded-radiology-reporting-benchmark-for-chest-x-rays/"}
+{"timestamp": "2025-07-30T16:14:41", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:41", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/blog/technical-approach-for-classifying-human-ai-interactions-at-scale/"}
+{"timestamp": "2025-07-30T16:14:43", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:43", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/blog/xinxing-xu-bridges-ai-research-and-real-world-impact-at-microsoft-research-asia-singapore/"}
+{"timestamp": "2025-07-30T16:14:44", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:44", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-learnings-from-cybersecurity/"}
+{"timestamp": "2025-07-30T16:14:45", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:45", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-learnings-from-genome-editing/"}
+{"timestamp": "2025-07-30T16:14:46", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:46", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-learnings-from-pharmaceuticals-and-medical-devices/"}
+{"timestamp": "2025-07-30T16:14:48", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:48", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-reflections/"}
+{"timestamp": "2025-07-30T16:14:49", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:49", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/podcast/how-ai-will-accelerate-biomedical-research-and-discovery/"}
+{"timestamp": "2025-07-30T16:14:51", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:51", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.microsoft.com/en-us/research/podcast/navigating-medical-education-in-the-era-of-generative-ai/"}
+{"timestamp": "2025-07-30T16:14:53", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:53", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/analysis/715450/2025-tv-shootout-value-electronics"}
+{"timestamp": "2025-07-30T16:14:53", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:53", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/games/715733/nintendo-direct-annoucement-july-2025-switch-2"}
+{"timestamp": "2025-07-30T16:14:53", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:53", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/news/715645/lovense-sex-toy-app-email-leak-vulnerability"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/news/715658/youtube-swearing-profanity-f-bombs-monetization"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/news/715730/youtube-jump-ahead-premium-feature-tv-rollout"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/news/715747/google-pixel-10-leak-qi2-pixelsnap-magnetic-wireless-charging"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:54", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/news/715769/adobe-windows-on-arm-premiere-pro-after-effects-beta-release"}
+{"timestamp": "2025-07-30T16:14:55", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:55", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/news/715798/tiktok-videos-footnotes-crowdsourced-fact-checks-launch"}
+{"timestamp": "2025-07-30T16:14:55", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:55", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/reviews/715171/samsung-galaxy-watch-8-review-smartwatch-wearos-antioxidant-gemini"}
+{"timestamp": "2025-07-30T16:14:55", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:55", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.theverge.com/reviews/715325/samsung-galaxy-z-flip-7-review"}
+{"timestamp": "2025-07-30T16:14:56", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:56", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/"}
+{"timestamp": "2025-07-30T16:14:56", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:56", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/gallery/best-kindle/"}
+{"timestamp": "2025-07-30T16:14:57", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:57", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/gallery/best-laptops/"}
+{"timestamp": "2025-07-30T16:14:58", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:58", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/gallery/best-reading-lights/"}
+{"timestamp": "2025-07-30T16:14:59", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:59", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/gallery/best-smartwatches/"}
+{"timestamp": "2025-07-30T16:14:59", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:14:59", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/review/lelo-dot/"}
+{"timestamp": "2025-07-30T16:15:00", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:00", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/review/nvidia-geforce-rtx-5060/"}
+{"timestamp": "2025-07-30T16:15:00", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:00", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/review/ternx-carry-on-luggage-stroller/"}
+{"timestamp": "2025-07-30T16:15:00", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:00", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/review/wolf-hybrid-mattress/"}
+{"timestamp": "2025-07-30T16:15:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/a-secretive-space-plane-is-set-to-launch-and-test-quantum-navigation-technology/"}
+{"timestamp": "2025-07-30T16:15:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/best-apple-tv-plus-shows/"}
+{"timestamp": "2025-07-30T16:15:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:01", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/big-tech-asked-for-looser-clean-water-act-permitting-trump-wants-to-give-it-to-them/"}
+{"timestamp": "2025-07-30T16:15:02", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:02", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/chatgpt-study-mode/"}
+{"timestamp": "2025-07-30T16:15:02", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:02", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/eds-sleep-apnea-treatments/"}
+{"timestamp": "2025-07-30T16:15:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/macos-26-tahoe-top-features/"}
+{"timestamp": "2025-07-30T16:15:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/mark-zuckerberg-ai-recruiting-spree-thinking-machines/"}
+{"timestamp": "2025-07-30T16:15:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:03", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/meta-ai-job-interview-coding/"}
+{"timestamp": "2025-07-30T16:15:04", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:04", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/sleep-apnea-biomarker-night-breathing/"}
+{"timestamp": "2025-07-30T16:15:04", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:04", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/the-pandemic-accelerated-brain-aging-even-in-people-who-never-got-covid/"}
+{"timestamp": "2025-07-30T16:15:04", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:04", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping: https://www.wired.com/story/verizon-promo-code/"}
+{"timestamp": "2025-07-30T16:15:05", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "\u2713 Scraped successfully"}
+{"timestamp": "2025-07-30T16:15:05", "level": "INFO", "logger": "bites_ai.scraper.scrape_articles", "message": "Scraping complete. 121/121 succeeded."}
+{"timestamp": "2025-07-30T16:16:03", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Found 136 documents to summarize."}
+{"timestamp": "2025-07-30T16:16:03", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI On: How Financial Services Companies Use Agentic AI to Enhance Productivity, Efficiency and Security"}
+{"timestamp": "2025-07-30T16:16:03", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:03", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Xinxing Xu bridges AI research and real-world impact at Microsoft Research Asia \u2013 Singapore"}
+{"timestamp": "2025-07-30T16:16:04", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:04", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: How to Run Coding Assistants for Free on RTX AI PCs and Workstations"}
+{"timestamp": "2025-07-30T16:16:04", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:04", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Cloudflare wants Google to change its AI search crawling. Google likely won\u2019t."}
+{"timestamp": "2025-07-30T16:16:05", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:05", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: xAI data center gets air permit to run 15 turbines, but imaging shows 24 on site"}
+{"timestamp": "2025-07-30T16:16:05", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:16:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI Testing and Evaluation: Learnings from genome editing"}
+{"timestamp": "2025-07-30T16:16:20", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-learnings-from-genome-editing/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 8269, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 8269, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:16:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Space Force bets on commercial entrants in $4B satcom contest"}
+{"timestamp": "2025-07-30T16:16:21", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:21", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI Testing and Evaluation: Learnings from cybersecurity"}
+{"timestamp": "2025-07-30T16:16:21", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-learnings-from-cybersecurity/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 8039, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 8039, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:16:21", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Key fair use ruling clarifies when books can be used for AI training"}
+{"timestamp": "2025-07-30T16:16:22", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:22", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI Testing and Evaluation: Reflections"}
+{"timestamp": "2025-07-30T16:16:22", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-reflections/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 6632, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 6632, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:16:22", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Technical approach for classifying human-AI interactions at scale"}
+{"timestamp": "2025-07-30T16:16:22", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:16:37", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Top Verizon Promo Codes & Deals | August 2025"}
+{"timestamp": "2025-07-30T16:16:38", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:38", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Cash App users can now pool money for group payments \u2014 even with non-users"}
+{"timestamp": "2025-07-30T16:16:38", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:38", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Skipping invalid doc (https://www.theverge.com/cs/features/709635/knock-it-off): 2 validation errors for ScrapedArticle\ntitle\n  Field required [type=missing, input_value={'image_prompt': None, 'i...sure \u2014 one [&#8230;]'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing\ndescription\n  Field required [type=missing, input_value={'image_prompt': None, 'i...sure \u2014 one [&#8230;]'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing"}
+{"timestamp": "2025-07-30T16:16:38", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: GeForce NOW\u2019s 20 July Games Bring the Heat to the Cloud"}
+{"timestamp": "2025-07-30T16:16:38", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:16:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: GeForce NOW Delivers Justice With \u2018RoboCop: Rogue City \u2014 Unfinished Business\u2019"}
+{"timestamp": "2025-07-30T16:16:54", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:54", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Nudify app\u2019s plan to dominate deepfake porn hinges on Reddit, 4chan, and Telegram, docs show"}
+{"timestamp": "2025-07-30T16:16:54", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:16:54", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Pay up or stop scraping: Cloudflare program charges bots for each crawl"}
+{"timestamp": "2025-07-30T16:16:54", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:17:09", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI Testing and Evaluation: Learnings from pharmaceuticals and medical devices"}
+{"timestamp": "2025-07-30T16:17:09", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.microsoft.com/en-us/research/podcast/ai-testing-and-evaluation-learnings-from-pharmaceuticals-and-medical-devices/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 11281, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 11281, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:17:10", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Will AI end cheap flights? Critics attack Delta\u2019s \u201cpredatory\u201d AI pricing."}
+{"timestamp": "2025-07-30T16:17:10", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:17:10", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Into the Omniverse: World Foundation Models Advance Autonomous Vehicle Simulation and Safety"}
+{"timestamp": "2025-07-30T16:17:10", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:17:25", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Everything that could go wrong with X\u2019s new AI-written community notes"}
+{"timestamp": "2025-07-30T16:17:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:17:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: How AI Factories Can Help Relieve Grid Stress"}
+{"timestamp": "2025-07-30T16:17:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:17:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Startup Uses NVIDIA RTX-Powered Generative AI to Make Coolers, Cooler"}
+{"timestamp": "2025-07-30T16:17:26", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:17:41", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The Best Kindle of 2025: Paperwhite, Scribe, or Colorsoft?"}
+{"timestamp": "2025-07-30T16:17:42", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:17:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: What Your Nighttime Breathing Says About Your Health"}
+{"timestamp": "2025-07-30T16:17:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:17:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Creative Agency Black Mixture Creates Stunning Visuals With Generative AI Powered by NVIDIA RTX"}
+{"timestamp": "2025-07-30T16:17:58", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:17:58", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: \u2018WUCHANG: Fallen Feathers\u2019 Lands in the Cloud"}
+{"timestamp": "2025-07-30T16:17:58", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:17:58", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google\u2019s AI Mode gets new \u2018Canvas\u2019 feature, real-time help with Search Live, and more"}
+{"timestamp": "2025-07-30T16:17:58", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:18:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google\u2019s NotebookLM rolls out Video Overviews"}
+{"timestamp": "2025-07-30T16:18:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google says it will sign EU\u2019s AI code of practice"}
+{"timestamp": "2025-07-30T16:18:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI video is invading YouTube Shorts and Google Photos starting today"}
+{"timestamp": "2025-07-30T16:18:15", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:15", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Surprising no one, new research says AI Overviews cause massive drop in search clicks"}
+{"timestamp": "2025-07-30T16:18:15", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:15", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The Best Smart Rings, Tested and Reviewed (2025)"}
+{"timestamp": "2025-07-30T16:18:15", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:18:30", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Lelo Dot Review: A Clitoral Pinpoint Vibrator"}
+{"timestamp": "2025-07-30T16:18:31", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:31", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Apple MacOS Tahoe 26: Top New Features to Try"}
+{"timestamp": "2025-07-30T16:18:31", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:18:46", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: TernX Review (2025): Travel With Young Kids Just Got Easier"}
+{"timestamp": "2025-07-30T16:18:47", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:47", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The Hyperflexible People Who May Help Unlock Better Sleep Apnea Treatments"}
+{"timestamp": "2025-07-30T16:18:47", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:47", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Nvidia AI chip challenger Groq said to be nearing new fundraising at $6B valuation"}
+{"timestamp": "2025-07-30T16:18:48", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:48", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Luma and Runway expect robotics to eventually be a big revenue driver for them"}
+{"timestamp": "2025-07-30T16:18:48", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:48", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Anthropic reportedly nears $170B valuation with potential $5B round"}
+{"timestamp": "2025-07-30T16:18:49", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:18:49", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Meta\u2019s \u201cAI superintelligence\u201d effort sounds just like its failed \u201cmetaverse\u201d"}
+{"timestamp": "2025-07-30T16:18:49", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:19:04", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: PadChest-GR: A bilingual grounded radiology reporting benchmark for chest X-rays"}
+{"timestamp": "2025-07-30T16:19:04", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:19:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: This founder left Silicon Valley to challenge U.S. defense supremacy from Athens, and investors are paying attention"}
+{"timestamp": "2025-07-30T16:19:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Navigating medical education in the era of generative AI"}
+{"timestamp": "2025-07-30T16:19:20", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.microsoft.com/en-us/research/podcast/navigating-medical-education-in-the-era-of-generative-ai/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 18303, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 18303, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:19:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: How AI will accelerate biomedical research and discovery"}
+{"timestamp": "2025-07-30T16:19:20", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.microsoft.com/en-us/research/podcast/how-ai-will-accelerate-biomedical-research-and-discovery/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 21022, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 21022, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:19:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: YouTube makes it easy for TV users to skip to the best bits of videos"}
+{"timestamp": "2025-07-30T16:19:21", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:21", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: LG Promo Codes: 20% Off | July 2025"}
+{"timestamp": "2025-07-30T16:19:21", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:19:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: CollabLLM: Teaching LLMs to collaborate with users"}
+{"timestamp": "2025-07-30T16:19:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: NYT to start searching deleted ChatGPT logs after beating OpenAI in court"}
+{"timestamp": "2025-07-30T16:19:37", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:37", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Big Tech Asked for Looser Clean Water Act Permitting. Trump Wants to Give It to Them"}
+{"timestamp": "2025-07-30T16:19:37", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:19:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Tea app disables DMs after second data breach exposed over a million private messages"}
+{"timestamp": "2025-07-30T16:19:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Indonesia on Track to Achieve Sovereign AI Goals With NVIDIA, Cisco and IOH"}
+{"timestamp": "2025-07-30T16:19:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: LegalZoom Promo Code: Exclusive 10% Off LLC Formations"}
+{"timestamp": "2025-07-30T16:19:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:19:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Half a million Spotify users are unknowingly grooving to an AI-generated band"}
+{"timestamp": "2025-07-30T16:19:53", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:20:08", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Meta\u2019s AI Recruiting Campaign Finds a New Target"}
+{"timestamp": "2025-07-30T16:20:09", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:09", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Into the Omniverse: How Global Brands Are Scaling Personalized Advertising With AI and 3D Content Generation"}
+{"timestamp": "2025-07-30T16:20:09", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:20:24", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Game On With GeForce NOW, the Membership That Keeps on Delivering"}
+{"timestamp": "2025-07-30T16:20:25", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:25", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Meta Is Going to Let Job Candidates Use AI During Coding Tests"}
+{"timestamp": "2025-07-30T16:20:25", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:25", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Microsoft in talks to maintain access to OpenAI\u2019s tech beyond AGI milestone"}
+{"timestamp": "2025-07-30T16:20:25", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:20:40", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The Pandemic Appears to Have Accelerated Brain Aging, Even in People Who Never Got Covid"}
+{"timestamp": "2025-07-30T16:20:41", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:41", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: NVIDIA RTX AI Accelerates FLUX.1 Kontext \u2014 Now Available for Download"}
+{"timestamp": "2025-07-30T16:20:41", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:20:56", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Wolf Memory Foam Hybrid Premium Firm Mattress Review: A New Alpha"}
+{"timestamp": "2025-07-30T16:20:56", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Observe continues to adapt to the changing world of software observability"}
+{"timestamp": "2025-07-30T16:20:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Cops\u2019 favorite AI tool automatically deletes evidence of when AI was used"}
+{"timestamp": "2025-07-30T16:20:58", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:20:58", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Delta\u2019s AI spying to \u201cjack up\u201d prices must be banned, lawmakers say"}
+{"timestamp": "2025-07-30T16:20:58", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:21:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: OpenAI launches Study Mode in ChatGPT"}
+{"timestamp": "2025-07-30T16:21:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:21:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Telecom giant Orange warns of disruption amid ongoing cyberattack"}
+{"timestamp": "2025-07-30T16:21:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:21:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: It\u2019s \u201cfrighteningly likely\u201d many US courts will overlook AI errors, expert says"}
+{"timestamp": "2025-07-30T16:21:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:21:14", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The 8 Best Amazon Echo and Alexa Speakers (2025): We\u2019ve Tested Them All"}
+{"timestamp": "2025-07-30T16:21:14", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:21:29", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: 15 Best Laptops (2025), WIRED-Tested and Approved"}
+{"timestamp": "2025-07-30T16:21:29", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:21:44", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: 9 Best Smartwatches (2025): Apple, Wear OS, Hybrid & Kids' Watches"}
+{"timestamp": "2025-07-30T16:21:45", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:21:45", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google begins rolling out AI search in YouTube"}
+{"timestamp": "2025-07-30T16:21:46", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:21:46", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Deadline Extended \u2014 Create a Project G-Assist Plug-In for a Chance to Win an NVIDIA GeForce RTX GPU and Laptop"}
+{"timestamp": "2025-07-30T16:21:46", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:22:01", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: 7 Best Reading Lights (2025): Clip-On, Rechargeable, Portable"}
+{"timestamp": "2025-07-30T16:22:01", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:01", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: CoSyn: The open-source tool that\u2019s making GPT-4V-level vision AI accessible to everyone"}
+{"timestamp": "2025-07-30T16:22:01", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:22:16", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google\u2019s new \u201cWeb Guide\u201d will use AI to organize your search results"}
+{"timestamp": "2025-07-30T16:22:17", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:17", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The 38 Best Shows on Apple TV+ Right Now (August 2025)"}
+{"timestamp": "2025-07-30T16:22:17", "level": "ERROR", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2717 Failed to summarize (https://www.wired.com/story/best-apple-tv-plus-shows/): Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 6069, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n", "exception": "Traceback (most recent call last):\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/summarizer/summarize_articles.py\", line 70, in main\n    summary = generate_summary(article.full_article_text)\n  File \"/home/ayham/Schreibtisch/bitesai_project/bites_ai/utils/llm_client.py\", line 66, in generate_summary\n    raise RuntimeError(f\"Groq API error: {response.status_code} {response.text}\")\nRuntimeError: Groq API error: 413 {\"error\":{\"message\":\"Request too large for model `mistral-saba-24b` in organization `org_01k0s5rs9kephr0amsdch5wyw0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 6069, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"}
+{"timestamp": "2025-07-30T16:22:17", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: SOSV bets plasma will change everything from semiconductors to spacecraft"}
+{"timestamp": "2025-07-30T16:22:18", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:18", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Spotify hints at a more chatty voice AI interface in the future"}
+{"timestamp": "2025-07-30T16:22:18", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:18", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Inside the LG G5&#8217;s shocking last-place finish at the 2025 TV Shootout"}
+{"timestamp": "2025-07-30T16:22:18", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:22:33", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Elon Musk\u2019s Boring Company to build Tesla tunnels under Nashville"}
+{"timestamp": "2025-07-30T16:22:34", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:34", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Trump\u2019s order to make chatbots anti-woke is unconstitutional, senator says"}
+{"timestamp": "2025-07-30T16:22:34", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:34", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Everything tech giants will hate about the EU\u2019s new AI rules"}
+{"timestamp": "2025-07-30T16:22:35", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:35", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: You can get two long-range Tile Pro trackers for the price of one"}
+{"timestamp": "2025-07-30T16:22:35", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:22:50", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google says UK government has not demanded an encryption backdoor for its users\u2019 data"}
+{"timestamp": "2025-07-30T16:22:51", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:51", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Isambard-AI, the UK\u2019s Most Powerful AI Supercomputer, Goes Live"}
+{"timestamp": "2025-07-30T16:22:51", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:51", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: A Secretive US Space Plane Will Soon Test Quantum Navigation Technology"}
+{"timestamp": "2025-07-30T16:22:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:22:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AIR lands $23M to bring its eVTOLs to the US"}
+{"timestamp": "2025-07-30T16:22:52", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:23:07", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Reach the \u2018PEAK\u2019 on GeForce NOW"}
+{"timestamp": "2025-07-30T16:23:07", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:23:07", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: ChatGPT\u2019s Study Mode Is Here. It Won\u2019t Fix Education\u2019s AI Problems"}
+{"timestamp": "2025-07-30T16:23:08", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:23:08", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: A Gaming GPU Helps Crack the Code on a Thousand-Year Cultural Conversation"}
+{"timestamp": "2025-07-30T16:23:08", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:23:08", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: NVIDIA CEO Jensen Huang Promotes AI in Washington, DC and China"}
+{"timestamp": "2025-07-30T16:23:08", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:23:23", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Nvidia Geforce RTX 5060 Review: Not Quite There"}
+{"timestamp": "2025-07-30T16:23:24", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:23:24", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: TikTok adds new parental controls, tools for creators"}
+{"timestamp": "2025-07-30T16:23:24", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:23:39", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Footnotes, TikTok\u2019s crowdsourced fact-checks, launches in the US"}
+{"timestamp": "2025-07-30T16:23:40", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:23:40", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Early Anthropic hire raises $15M to insure AI agents and help startups deploy safely"}
+{"timestamp": "2025-07-30T16:23:40", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:23:55", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Chinese startup Z.ai launches powerful open source GLM-4.5 model family with PowerPoint creation"}
+{"timestamp": "2025-07-30T16:23:55", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:23:55", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Anthropic throttles Claude rate limits, devs call foul"}
+{"timestamp": "2025-07-30T16:23:55", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:24:10", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Arcee opens up new enterprise-focused, customizable AI model AFM-4.5B trained on \u2018clean, rigorously filtered data\u2019"}
+{"timestamp": "2025-07-30T16:24:11", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:24:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Positron believes it has found the secret to take on Nvidia in AI inference chips \u2014 here\u2019s how it could benefit enterprises"}
+{"timestamp": "2025-07-30T16:24:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:24:26", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Qwen3-Coder-480B-A35B-Instruct launches and it \u2018might be the best coding model yet\u2019"}
+{"timestamp": "2025-07-30T16:24:26", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:24:41", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: How E2B became essential to 88% of Fortune 100 companies and raised $21 million"}
+{"timestamp": "2025-07-30T16:24:42", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:24:42", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Freed says 20,000 clinicians are using its medical AI transcription \u2018scribe,\u2019 but competition is rising fast"}
+{"timestamp": "2025-07-30T16:24:42", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:24:57", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google DeepMind says its new AI can map the entire planet with unprecedented accuracy"}
+{"timestamp": "2025-07-30T16:24:57", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:25:12", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: It\u2019s Qwen\u2019s summer: new open source Qwen3-235B-A22B-Thinking-2507 tops OpenAI, Gemini reasoning models on key benchmarks"}
+{"timestamp": "2025-07-30T16:25:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:25:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Meta announces its Superintelligence Labs Chief Scientist: former OpenAI GPT-4 co-creator Shengjia Zhao"}
+{"timestamp": "2025-07-30T16:25:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:25:13", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Nightfall launches \u2018Nyx,\u2019 an AI that automates data loss prevention at enterprise scale"}
+{"timestamp": "2025-07-30T16:25:14", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:25:29", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: ChatGPT just got smarter: OpenAI\u2019s Study Mode helps students learn step-by-step"}
+{"timestamp": "2025-07-30T16:25:29", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:25:29", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: AI vs. AI: Prophet Security raises $30M to replace human analysts with autonomous defenders"}
+{"timestamp": "2025-07-30T16:25:29", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:25:44", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: No more links, no more scrolling\u2014The browser is becoming an AI Agent"}
+{"timestamp": "2025-07-30T16:25:44", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:25:59", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: New AI architecture delivers 100x faster reasoning than LLMs with just 1,000 training examples"}
+{"timestamp": "2025-07-30T16:26:00", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:26:00", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Sparrow raises $35M Series B to automate the employee leave management nightmare"}
+{"timestamp": "2025-07-30T16:26:00", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:26:15", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Why AI is making us lose our minds (and not in the way you\u2019d think)"}
+{"timestamp": "2025-07-30T16:26:16", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:26:16", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: White House plan signals \u201copen-weight first\u201d era\u2014and enterprises need new guardrails"}
+{"timestamp": "2025-07-30T16:26:16", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:26:16", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Anthropic unveils \u2018auditing agents\u2019 to test for AI misalignment"}
+{"timestamp": "2025-07-30T16:26:16", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:26:31", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: When progress doesn\u2019t feel like home: Why many are hesitant to join the AI migration"}
+{"timestamp": "2025-07-30T16:26:32", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:26:47", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Writer launches a \u2018super agent\u2019 that actually gets sh*t done, outperforms OpenAI on key benchmarks"}
+{"timestamp": "2025-07-30T16:26:47", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:27:02", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: How can enterprises keep systems safe as AI agents join human employees? Cyata launches with a new, dedicated solution"}
+{"timestamp": "2025-07-30T16:27:02", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:02", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Stack Overflow data reveals the hidden productivity tax of \u2018almost right\u2019 AI code"}
+{"timestamp": "2025-07-30T16:27:03", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:03", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Runloop lands $7M to power AI coding agents with cloud-based devboxes"}
+{"timestamp": "2025-07-30T16:27:03", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:27:18", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google\u2019s new robotics AI can run without the cloud and still tie your shoes"}
+{"timestamp": "2025-07-30T16:27:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Fed up with brands that use corn syrup and skim milk, this mother developed her own \u2018clean\u2019 baby formula"}
+{"timestamp": "2025-07-30T16:27:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:19", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: YouTube loosens profanity rules for monetized videos"}
+{"timestamp": "2025-07-30T16:27:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: YouTube rolls out age-estimation tech to identify US teens and apply additional protections"}
+{"timestamp": "2025-07-30T16:27:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:20", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Is Silicon Valley Losing Its Influence on DC?"}
+{"timestamp": "2025-07-30T16:27:20", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:27:35", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: YouTube tells creators they can drop more F-bombs"}
+{"timestamp": "2025-07-30T16:27:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google\u2019s Pixel 10 sure looks like it\u2019ll support magnetic Qi2 charging"}
+{"timestamp": "2025-07-30T16:27:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:36", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Google\u2019s AI Mode update adds even more tools for students"}
+{"timestamp": "2025-07-30T16:27:36", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:27:51", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Lovense was told its sex toy app leaked users\u2019 emails and didn&#8217;t fix it"}
+{"timestamp": "2025-07-30T16:27:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:52", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: TikTok videos are about to get crowdsourced fact checks on them"}
+{"timestamp": "2025-07-30T16:27:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Nintendo&#8217;s next Switch 2 Direct is on July 31st"}
+{"timestamp": "2025-07-30T16:27:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:27:53", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Samsung Galaxy Z Flip 7 review: more of a good thing"}
+{"timestamp": "2025-07-30T16:27:53", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:28:08", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: Adobe releases Windows on Arm versions of Premiere Pro and After Effects"}
+{"timestamp": "2025-07-30T16:28:09", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:28:09", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The dangerously blurry line between wellness and medical tech"}
+{"timestamp": "2025-07-30T16:28:09", "level": "WARNING", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u26a0 Rate limited. Sleeping briefly..."}
+{"timestamp": "2025-07-30T16:28:24", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Summarizing: The Samsung Galaxy Watch 8 is stuck in a familiar orbit"}
+{"timestamp": "2025-07-30T16:28:24", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "\u2713 Summary saved"}
+{"timestamp": "2025-07-30T16:28:24", "level": "INFO", "logger": "bites_ai.summarizer.summarize_articles", "message": "Done. 82/136 summarized. 7 failed."}

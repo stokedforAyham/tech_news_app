@@ -1,0 +1,17 @@
+README.txt
+setup.py
+BITES_AI.egg-info/PKG-INFO
+BITES_AI.egg-info/SOURCES.txt
+BITES_AI.egg-info/dependency_links.txt
+BITES_AI.egg-info/top_level.txt
+fetcher/__init__.py
+fetcher/fetch_rss.py
+fetcher/tests.py
+scraper/__init__.py
+scraper/scrape_articles.py
+summarizer/__init__.py
+summarizer/summarize_articles.py
+utils/__init__.py
+utils/firestore_client.py
+utils/rss_parser.py
+utils/text_extractor.py
